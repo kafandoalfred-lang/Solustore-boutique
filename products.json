@@ -42,5 +42,16 @@
     "link": "https://solustore.netlify.app/produit-sacoche.html",
     "image_link": "https://solustore.netlify.app/fb-sacoche.jpg",
     "brand": "SoluStore"
+  },
+  {
+    "id": "sac-bandouliere-voyage",
+    "title": "Sac à Bandoulière Grande Capacité – Maternité, Voyage & Week-end",
+    "description": "Sac multifonction grande capacité en nylon imperméable et durable, ultra-léger et pliable. Idéal pour la maternité, les vacances, le week-end ou le travail. Prix : 7 000 FCFA (livraison aux frais du client).",
+    "availability": "in stock",
+    "condition": "new",
+    "price": "7000 XOF",
+    "link": "https://solustore.netlify.app/produit-sac-bandouliere.html",
+    "image_link": "https://solustore.netlify.app/sac-bandouliere-1.jpg",
+    "brand": "Lankaidi"
   }
 ]

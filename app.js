@@ -479,6 +479,33 @@ const sacocheSlides = [
     }
 ];
 
+const bandouliereSlides = [
+    {
+        img: "sac-bandouliere-1.jpg",
+        badge: "NOUVEAU • Maternité & Voyage",
+        badgeColor: "var(--success-color)",
+        badgeBg: "rgba(5, 150, 105, 0.1)",
+        title: "SAC BANDOULIÈRE XL",
+        desc: "Grande capacité, nylon imperméable, ultra-léger et pliable. Idéal maternité, voyage & week-end."
+    },
+    {
+        img: "sac-bandouliere-2.jpg",
+        badge: "Fermeture Solide",
+        badgeColor: "var(--text-color)",
+        badgeBg: "rgba(0,0,0,0.05)",
+        title: "SAC BANDOULIÈRE XL",
+        desc: "Poignées souples confortables, bandoulière pratique et fermeture double zip résistante."
+    },
+    {
+        img: "sac-bandouliere-3.jpg",
+        badge: "Nylon Imperméable",
+        badgeColor: "var(--text-color)",
+        badgeBg: "rgba(0,0,0,0.05)",
+        title: "SAC BANDOULIÈRE XL",
+        desc: "Tissu écologique résistant à l'eau avec sangles renforcées, pliable pour un rangement compact."
+    }
+];
+
 function initDynamicCard(cardId, slides, interval) {
     const card = document.getElementById(cardId);
     if (!card) return;
@@ -518,6 +545,7 @@ function initDynamicCard(cardId, slides, interval) {
 }
 
 // Initialize dynamic cards
+initDynamicCard('card-bandouliere', bandouliereSlides, 3400);
 initDynamicCard('card-essentials', essentialsSlides, 3500);
 initDynamicCard('card-landkaidi', landkaidiSlides, 3800);
 initDynamicCard('card-cat', catSlides, 4100);
