@@ -486,7 +486,7 @@ const bandouliereSlides = [
         badgeColor: "var(--success-color)",
         badgeBg: "rgba(5, 150, 105, 0.1)",
         title: "SAC BANDOULIÈRE XL",
-        desc: "Grande capacité, nylon imperméable, ultra-léger et pliable. Idéal maternité, voyage & week-end."
+        desc: "Grande capacité, nylon imperméable et fermeture solide. Idéal maternité, voyage & week-end."
     },
     {
         img: "sac-bandouliere-2.jpg",
@@ -502,7 +502,7 @@ const bandouliereSlides = [
         badgeColor: "var(--text-color)",
         badgeBg: "rgba(0,0,0,0.05)",
         title: "SAC BANDOULIÈRE XL",
-        desc: "Tissu écologique résistant à l'eau avec sangles renforcées, pliable pour un rangement compact."
+        desc: "Tissu écologique résistant à l'eau avec sangles renforcées et grande capacité de rangement."
     }
 ];
 
